@@ -6,7 +6,8 @@
     "start": "react-app-rewired start",
     "build": "react-app-rewired build",
     "test": "react-app-rewired test",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "proxy": "node ipfs-proxy-simple.js"
   },
   "dependencies": {
     "ipfs-http-client": "^59.0.0",
@@ -14,11 +15,12 @@
     "react-dom": "^17.0.2",
     "react-hooks-global-state": "^1.0.2",
     "react-icons": "^4.3.1",
+    "react-identicons": "^1.2.5",
     "react-router-dom": "6",
     "react-scripts": "5.0.0",
     "web-vitals": "^2.1.4",
     "web3": "^1.7.1",
-    "react-identicons": "^1.2.5"
+    "ws": "^8.19.0"
   },
   "devDependencies": {
     "@openzeppelin/contracts": "^4.5.0",
@@ -35,6 +37,7 @@
     "buffer": "^6.0.3",
     "chai": "^4.3.6",
     "chai-as-promised": "^7.1.1",
+    "concurrently": "^9.2.1",
     "crypto-browserify": "^3.12.0",
     "dotenv": "^16.0.0",
     "https-browserify": "^1.0.0",

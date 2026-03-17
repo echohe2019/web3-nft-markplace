@@ -4,8 +4,8 @@ module.exports = {
   darkMode: "media", // Updated to media as recommended
   theme: {
     fontFamily: {
-      display: ["Open Sans", "sans-serif"],
-      body: ["Open Sans", "sans-serif"],
+      display: ["JetBrains Mono", "monospace"],
+      body: ["JetBrains Mono", "monospace"],
     },
     extend: {
       screens: {

@@ -26,6 +26,10 @@ module.exports = function override(config) {
     config.ignoreWarnings = [
         (warning) => {
             return warning.message.includes('Replace color-adjust to print-color-adjust');
+        },
+        // Ignore source map parsing errors for dag-jose
+        (warning) => {
+            return warning.message.includes('to parse source map from') && warning.message.includes('dag-jose');
         }
     ];
     
